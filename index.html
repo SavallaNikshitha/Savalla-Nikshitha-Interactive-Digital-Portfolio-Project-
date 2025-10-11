@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savalla Nikshitha | Interactive Digital Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Interactive Digital Portfolio</div>
+  <div class="menu-toggle" id="menuToggle"><span></span><span></span><span></span></div>
+  <ul id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="Savalla_Nikshitha_Resume.pdf" download class="resume-btn">Download Resume</a></li>
+    <li><button id="darkModeToggle">Switch to Light Mode</button></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+  <!-- Header -->
+  <header>
+    <img id="profilePreview" class="profile-img" src="images/profile.jpg" alt="Profile Image" title="Click to upload profile">
+    <input type="file" id="uploadProfile" accept="image/*" style="display:block; margin:10px auto;">
+    <div class="typing">Hi, I am Savalla Nikshitha</div>
+    <div class="tagline">Computer Science Engineer, Web Developer, Programmer</div>
+    <div class="social-icons">
+      <a href="https://github.com/SavallaNikshitha" target="_blank"><i class="fab fa-github fa-2x"></i></a>
+      <a href="https://www.linkedin.com/in/savalla-nikshitha-5109b1349" target="_blank"><i class="fab fa-linkedin fa-2x"></i></a>
+      <a href="mailto:savallanikshitha@gmail.com"><i class="fas fa-envelope fa-2x"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="list-item">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am a 3rd-year Computer Science and Engineering student at Jyothishmathi Institute of Technology and Science, Karimnagar, Telangana. Passionate about coding, web development, and cybersecurity. I enjoy building projects that turn ideas into real applications and continuously enhancing my skills in software development, networking, and cloud technologies.
+    </p>
+    <ul style="text-align:center; margin-top:10px; list-style:none;">
+      <li>Skilled in C, Python, Java, and Web Development.</li>
+      <li>Enthusiastic about learning new technologies and frameworks.</li>
+      <li>Hands-on experience with cybersecurity fundamentals.</li>
+      <li>Team player with collaborative project experience.</li>
+      <li>Committed to continuous growth in the tech field.</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="list-item">
+    <h2 class="section-title">Skills</h2>
+    <div>
+      <div class="skill">C Programming</div>
+      <div class="skill">Python</div>
+      <div class="skill">Java</div>
+      <div class="skill">Web Development</div>
+      <div class="skill">HTML5 & CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React.js</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">DBMS</div>
+      <div class="skill">Networking</div>
+      <div class="skill">Cybersecurity</div>
+      <div class="skill">Front-end Development</div>
+      <div class="skill">Team Leadership</div>
+      <div class="skill">Git & GitHub</div>
+      <div class="skill">Linux</div>
+      <div class="skill">Cloud Computing</div>
+      <div class="skill">Problem Solving</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="list-item">
+    <h2 class="section-title">Projects</h2>
+    <article class="list-item">
+      <h3>Vehicle Tracking System</h3>
+      <small>Real-time GPS Tracking · Web Dashboard</small>
+      <p>Developed a real-time vehicle tracking system with GPS integration.</p>
+    </article>
+    <article class="list-item">
+      <h3>Portfolio Website</h3>
+      <small>HTML, CSS, JavaScript</small>
+      <p>Created this portfolio site with interactive features and modern UI.</p>
+    </article>
+  </section>
+
+  <!-- Experience / Certificates -->
+  <section id="experience" class="list-item">
+    <h2 class="section-title">Experience / Certificates</h2>
+    <article>
+      <h3>IBM Skill Build</h3>
+      <small>Web Development Fundamentals</small>
+      <input type="file" id="uploadExp1" accept="image/*">
+      <img id="exp1Preview" class="certificate-img" src="images/ibm.jpg" alt="IBM Certificate">
+    </article>
+    <article>
+      <h3>Cisco Networking Academy</h3>
+      <small>Introduction to Cybersecurity</small>
+      <input type="file" id="uploadExp2" accept="image/*">
+      <img id="exp2Preview" class="certificate-img" src="images/cyber.jpg" alt="Cisco Cybersecurity Certificate">
+    </article>
+    <article>
+      <h3>Cisco Networking Academy</h3>
+      <small>Networking Basics</small>
+      <input type="file" id="uploadExp3" accept="image/*">
+      <img id="exp3Preview" class="certificate-img" src="images/network.jpg" alt="Cisco Networking Certificate">
+    </article>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="list-item">
+    <h2 class="section-title">FAQ</h2>
+    <div id="faqList">
+      <!-- 15 FAQ items -->
+      <div class="faq-item"><div class="faq-question">1. Challenges for B.Tech students?</div><div class="faq-answer">Time management, practical assignments, exams.</div></div>
+      <div class="faq-item"><div class="faq-question">2. How to improve programming skills?</div><div class="faq-answer">Practice consistently, work on real projects.</div></div>
+      <div class="faq-item"><div class="faq-question">3. Importance of networking?</div><div class="faq-answer">Essential for IT infrastructure and security understanding.</div></div>
+      <div class="faq-item"><div class="faq-question">4. How to learn cybersecurity?</div><div class="faq-answer">Enroll in courses, practice labs, stay updated.</div></div>
+      <div class="faq-item"><div class="faq-question">5. Efficient project management?</div><div class="faq-answer">Use project management tools and teamwork.</div></div>
+      <div class="faq-item"><div class="faq-question">6. Importance of DBMS?</div><div class="faq-answer">Databases are core to almost every software.</div></div>
+      <div class="faq-item"><div class="faq-question">7. How to contribute to open source?</div><div class="faq-answer">Find projects on GitHub, submit PRs, communicate with maintainers.</div></div>
+      <div class="faq-item"><div class="faq-question">8. How to prepare for coding interviews?</div><div class="faq-answer">Practice algorithms, data structures, mock interviews.</div></div>
+      <div class="faq-item"><div class="faq-question">9. How to improve web development skills?</div><div class="faq-answer">Build projects, learn new frameworks, study best practices.</div></div>
+      <div class="faq-item"><div class="faq-question">10. Recommended Python resources?</div><div class="faq-answer">Online tutorials, books, and practice exercises.</div></div>
+      <div class="faq-item"><div class="faq-question">11. Best way to learn Java?</div><div class="faq-answer">Practice OOP concepts, small projects, and exercises.</div></div>
+      <div class="faq-item"><div class="faq-question">12. How to enhance front-end skills?</div><div class="faq-answer">Learn frameworks like React, build UI components.</div></div>
+      <div class="faq-item"><div class="faq-question">13. Importance of team leadership?</div><div class="faq-answer">Leadership improves collaboration and project success.</div></div>
+      <div class="faq-item"><div class="faq-question">14. How to start with networking basics?</<div class="faq-item"><div class="faq-question">14. How to start with networking basics?</div><div class="faq-answer">Understand OSI model, TCP/IP, and hands-on labs.</div></div>
+      <div class="faq-item"><div class="faq-question">15. How to secure a web application?</div><div class="faq-answer">Follow OWASP guidelines, input validation, and encryption.</div></div>
+    </div>
+    <div class="faq-query">
+      <input type="text" id="faqInput" placeholder="Ask your question...">
+      <button id="faqSubmit">Submit</button>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="list-item">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-box">
+      <p>Name: Savalla Nikshitha</p>
+      <p>Email: <a href="mailto:savallanikshitha@gmail.com"><i class="fas fa-envelope"></i> savallanikshitha@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/SavallaNikshitha" target="_blank"><i class="fab fa-github"></i> https://github.com/SavallaNikshitha</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/savalla-nikshitha-5109b1349" target="_blank"><i class="fab fa-linkedin"></i> https://www.linkedin.com/in/savalla-nikshitha-5109b1349</a></p>
+    </div>
+  </section>
+
+</div>
+
+<footer>&copy; 2025 Savalla Nikshitha. All Rights Reserved.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
